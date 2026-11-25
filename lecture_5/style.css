@@ -1,0 +1,6 @@
+.container{
+    border: solid 1px black;
+    background-color: silver;
+    padding: 10px;
+    margin: 0 auto;
+}
